@@ -1,0 +1,4 @@
+interface:
+  display_name: "Answerme Studio"
+  short_description: "Do briefing à marca e ao produto full stack"
+  default_prompt: "Usa $answerme-studio para criar a minha startup. Antes de começar, pergunta pelo nome, tecnologias, preferências e objetivo da primeira entrega."

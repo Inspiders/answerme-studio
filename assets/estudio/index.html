@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-AO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Answerme Studio · Laboratório visual</title><link rel="icon" href="../marca/favicon.svg"><link rel="stylesheet" href="studio.css"></head>
+<body><header><img src="../marca/answerme-chat.svg" alt="Answerme"> <b>Studio</b><a class="gallery" href="colecao/index.html">Ver coleção</a></header>
+<main><aside><h1>Direção visual</h1><p>Compara as opções no mesmo ecrã.</p>
+<form>
+<label>Fonte dos títulos<select id="font"><option value="Inter">Inter</option><option value="Arial">Arial</option><option value="Ponto">Answerme Ponto</option><option value="Bloco">Answerme Bloco</option><option value="Georgia">Georgia</option></select></label>
+<label>Escala<select id="scale"><option value="compact">Compacta</option><option value="regular">Confortável</option><option value="large">Ampla</option></select></label>
+<label>Fundo<select id="wash"><option value="brand">Horizonte lilás</option><option value="soft">Lilás suave</option><option value="flat">Preto liso</option></select></label>
+<label>Movimento<select id="motion"><option value="slow">Suave</option><option value="standard">Normal</option><option value="none">Sem animação</option></select></label>
+<button type="button" id="replay">Repetir entrada</button><button type="button" id="save">Guardar preferências</button>
+</form><p id="spec"></p><small>O ficheiro de preferências pode acompanhar o briefing do projeto.</small></aside>
+<div id="screen"><section><div class="intro"><small><i></i> Atendimento com IA</small><h2>Cada conversa<br>no mesmo lugar.</h2><p>Responde a clientes, consulta o stock e acompanha as vendas da tua equipa.</p></div><div class="arc"></div></section>
+<div class="below"><button id="restart">Repetir conversa</button>
+<div class="grid"><article><div><img src="../marca/favicon.svg" alt=""><b>Assistente</b></div><p>Respostas com o tom da tua marca.</p></article><article><div><b>Catálogo</b></div><p>Preços e quantidades disponíveis.</p></article><article><div><b>Vendas</b></div><p>Oportunidades em acompanhamento.</p></article></div>
+<div class="chat"><div><b>Conversa de exemplo</b><button id="pause">Pausar</button></div><p>Quanto custa a entrega em Luanda?</p><p id="reply"></p></div>
+</div></div></main><script src="studio.js"></script></body></html>
